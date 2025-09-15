@@ -1,0 +1,7 @@
+SeleniumPractice\PageObjectModel\CartPage.class
+SeleniumPractice\PageObjectModel\OrderCompletedPage.class
+SeleniumPractice\PageObjectModel\OrdersPage.class
+SeleniumPractice\PageObjectModel\ProductCatelog.class
+SeleniumPractice\PageObjectModel\CheckOutPage.class
+SeleniumPractice\PageObjectModel\LandingPage.class
+SeleniumPractice\AbstractComponent\AbstractComponent.class

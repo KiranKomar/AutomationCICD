@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-09T11:49:46 IST" name="Default suite" finished-at="2025-09-09T11:49:53 IST" duration-ms="6990">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Cucumber.TestNgTestRunner@f316aeb]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-09-09T11:49:46 IST" name="Default test" finished-at="2025-09-09T11:49:53 IST" duration-ms="6990">
+      <class name="Cucumber.TestNgTestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:Cucumber.TestNgTestRunner@f316aeb]" started-at="2025-09-09T11:49:46 IST" name="setUpClass" finished-at="2025-09-09T11:49:47 IST" duration-ms="736" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@3513c84c]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Cucumber.TestNgTestRunner@f316aeb]" started-at="2025-09-09T11:49:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-09T11:49:53 IST" duration-ms="5956" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Postitve testing of submitting the order"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Purchase the order from ecommerce"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "org.openqa.selenium.WebElement.findElement(org.openqa.selenium.By)" because "product" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebElement.findElement(org.openqa.selenium.By)" because "product" is null
+at SeleniumPractice.PageObjectModel.ProductCatelog.ClickOnAddtoCart(ProductCatelog.java:48)
+at KiranTest.stepdefination.StpeDefinationImplementation.i_added_the_product_name(StpeDefinationImplementation.java:40)
+at ✽.i added the <Product name>(file:///C:/Users/HomePC/Desktop/Kiranpractice/SeleniumProjectDesign/src/test/java/Cucumber/submitOrder.feature:12)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:Cucumber.TestNgTestRunner@f316aeb]" started-at="2025-09-09T11:49:53 IST" name="tearDownClass" finished-at="2025-09-09T11:49:53 IST" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- Cucumber.TestNgTestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
